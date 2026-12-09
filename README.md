@@ -8,7 +8,7 @@ At the end, the idol appears as an angel on the central television, and the word
 
 ## Online experience
 
-The link to the final hosted version will be added here after deployment.
+[The link to the final hosted version will be added here after deployment.](https://donghuaiyu5-ui.github.io/Future-as-System/)
 
 ## How to experience the ritual
 
