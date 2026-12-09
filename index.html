@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A daily ritual for Virtual Angel." />
+    <title>Virtual Angel — Daily Ritual</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/three-runtime.js" defer></script>
+    <script src="assets/offline/embedded-media.js" defer></script>
+    <script src="src/experience.js" defer></script>
+    <script src="src/entrance.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="threshold" aria-label="Virtual Angel">
+        <audio
+          id="entrance-audio"
+          src="assets/entrance-trimmed.mp3"
+          preload="auto"
+        ></audio>
+        <div class="entrance-incantations" aria-hidden="true">
+          <p class="entrance-incantation">Click the cross</p>
+        </div>
+        <button
+          class="cross-link"
+          type="button"
+          aria-label="Begin today's ritual"
+          aria-controls="ritual"
+          aria-expanded="false"
+        >
+          <span class="cross" aria-hidden="true"
+            ><canvas class="cross-model" width="420" height="480"></canvas
+          ></span>
+        </button>
+      </section>
+
+      <section
+        id="ritual"
+        class="sanctuary"
+        aria-label="Ritual room"
+        tabindex="-1"
+        hidden
+      >
+        <audio
+          id="room-music"
+          src="assets/bgm1-quick-start.mp3"
+          preload="auto"
+          loop
+        ></audio>
+        <canvas
+          id="room-canvas"
+          aria-label="3D room with retro televisions, cushions and a cross"
+        ></canvas>
+        <canvas id="room-effects" aria-hidden="true" hidden></canvas>
+        <audio
+          id="tv-audio"
+          src="assets/entrance-trimmed.mp3"
+          preload="auto"
+        ></audio>
+        <h1 id="room-title" hidden>COME CLOSER</h1>
+        <p id="room-status" role="status">Loading room…</p>
+        <button id="tv-action" class="sr-only" type="button" hidden>
+          Select the central television
+        </button>
+        <p id="tv-status" class="sr-only" role="status"></p>
+        <div class="gesture-prompt">
+          <p id="gesture-instruction" role="status"></p>
+          <progress
+            id="gesture-progress"
+            aria-label="Gesture hold progress"
+            max="1"
+            value="0"
+            hidden
+          ></progress>
+          <button id="ritual-restart" type="button" hidden>
+            CLICK TO START AGAIN
+          </button>
+        </div>
+        <video
+          id="tv-camera"
+          autoplay
+          muted
+          playsinline
+          aria-hidden="true"
+        ></video>
+      </section>
+    </main>
+  </body>
+</html>
